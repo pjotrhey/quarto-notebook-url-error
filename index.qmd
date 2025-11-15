@@ -1,0 +1,10 @@
+---
+title: "Notebook URL demo"
+format: html
+notebook-view:
+  - notebook: penguins.ipynb
+    url: "https://quarto.org"
+    title: "Open Quarto.org"
+---
+
+{{< embed penguins.ipynb#species-counts echo=true >}}
